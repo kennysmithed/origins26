@@ -116,6 +116,7 @@ Use the time to catch up or read ahead.
 ### Week 11 (30th November): Revision lecture
 
 This will be a short recap on the course and a chance to discuss the upcoming exam.
+- [Lecture slides](slides/origins_lecture_wk11.pdf)
 
 ## A historical note
 
