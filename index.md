@@ -115,7 +115,8 @@ Use the time to catch up or read ahead.
 
 ### Week 11 (30th November): Revision lecture
 
-This will be a short recap on the course and a chance to discuss the upcoming exam.
+This will be a short recap on the course and a chance to discuss the upcoming exam, in the usual lecture slot. There are no workshops in week 11.
+
 - [Lecture slides](slides/origins_lecture_wk11.pdf)
 
 ## A historical note
